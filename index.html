@@ -10,8 +10,8 @@
   <meta name="theme-color" content="#151413" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <script>if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('seen')</script>
-  <script type="module" crossorigin src="/assets/index-BCf7o-iG.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-0ayWfxcj.css">
+  <script type="module" crossorigin src="/assets/index-eDhehDZY.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CmwLprIs.css">
 </head>
 <body>
   <a class="skip" href="#wire">Skip to the work</a>
@@ -93,6 +93,7 @@
       <div class="layer-head">
         <h2 id="h-wire" data-pad data-fx="scramble" data-pixel="square">Wire</h2>
         <p class="lede">Down here a packet is still voltage on a wire. Nothing is hidden, so nothing can lie to you.</p>
+        <p class="how">I start with the raw bytes before I reach for a library. If I can't see the frame, I can't trust what the tool says about it. Then I measure what each frame costs and remove copies and system calls until the fast path keeps up.</p>
         <p class="tools">C on Linux, AF_PACKET raw sockets, POSIX shared memory and mmap.</p>
       </div>
 
@@ -112,6 +113,7 @@
       <div class="layer-head">
         <h2 id="h-kernel" data-pad data-fx="drop" data-pixel="bar">Kernel</h2>
         <p class="lede">Code that isn't allowed to fail, even while parts of it are crashing.</p>
+        <p class="how">I assume every part will crash, and design so that its neighbours don't care. Safety lives in its own process, urgent work can't be starved, and the state stays readable with ordinary tools like <code>cat</code>.</p>
         <p class="tools">C on QNX 8.0, microkernel message passing, pulses and resource managers.</p>
       </div>
 
@@ -131,6 +133,7 @@
       <div class="layer-head">
         <h2 id="h-infra" data-pad data-fx="queue" data-pixel="led">Infrastructure</h2>
         <p class="lede">The plumbing everything else stands on. When it works, nobody notices it.</p>
+        <p class="how">If a machine can't be rebuilt with one command, it isn't finished. I keep setups scripted, locked down by default and checked on a timer, and I'd rather use a tool I already have, like git, than add a server.</p>
         <p class="tools">Ubuntu Server, Docker, Tailscale, systemd, tmux, git, Python and Bash.</p>
       </div>
 
@@ -161,6 +164,7 @@
       <div class="layer-head">
         <h2 id="h-guard" data-pad data-fx="alarm" data-pixel="solid">Guard</h2>
         <p class="lede">What happens when someone lies to an AI that can spend your money.</p>
+        <p class="how">I test against the worst agent I can build, one that obeys every instruction it reads, and count what it costs. A defence only counts if real payments still go through.</p>
         <p class="tools">TypeScript and Node, MCP, the PayPal Agent Toolkit and hash-chained audit logs.</p>
       </div>
 
@@ -188,6 +192,7 @@
       <div class="layer-head">
         <h2 id="h-mind" data-pad data-fx="focus" data-pixel="dot">Mind</h2>
         <p class="lede">Models I've wired into things, fine-tuned, and written from scratch.</p>
+        <p class="how">I don't publish numbers until they're real, and my models are built to say “insufficient evidence” when that's the honest answer. I'd rather a model cite its tools than sound sure of itself.</p>
         <p class="tools">PyTorch, LoRA, Qwen2.5, Ollama, embeddings, FastAPI and vLLM.</p>
       </div>
 
